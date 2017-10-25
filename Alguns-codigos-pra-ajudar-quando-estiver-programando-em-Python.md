@@ -1,15 +1,15 @@
-# Strings
+## Strings
 
-`text = "Some string, with some stuff."
+``text = "Some string, with some stuff."
 
 text2 = "Yet, another string here."
 
 text3 = "Concatenation combines strings like \"" + text + "\" and \"" + text2  + "\""
-print(text3)`
+print(text3)``
 
-# Formating
+## Formating
 
-`\n: New Line
+``\n: New Line
 
 text = 'Often\nYou need a new line'
 print(text)
@@ -75,13 +75,13 @@ print(text_length)
 text = "Some other length"
 text_length2 = len(text)
 print(text_length2)
-17`
+17``
 
-# Substitution
+## Substitution
 
-## Format with Keyword Arguments (Variables)
+### Format with Keyword Arguments (Variables)
 
-`text = "This is {variable_a} formatted string".format(variable_a="variable based")
+``text = "This is {variable_a} formatted string".format(variable_a="variable based")
 print(text)
 
 text = "This is another {variable_a} formatted string with \
@@ -143,9 +143,9 @@ print(text)
 text = "400 decimal places: %.400f" %(20)
 print(text)`
 
-# Date Substitution Docs
+## Date Substitution Docs
 
-`import datetime
+``import datetime
 today = datetime.date.today()
 text = '{today.month}/{today.day}/{today.year}'.format(today=today)
 print(text)
@@ -170,11 +170,11 @@ print(text)
 now = datetime.datetime.now()
 date_text = now.strftime('%x')
 text = "Time is %s" %(date_text)
-print(text)`
+print(text)``
 
-# Working with Files
+## Working with Files
 
-`file_obj = open(file_name, "<mode>")
+``file_obj = open(file_name, "<mode>")``
 
 Mode 	Description
 "r" 	Read only. Default mode.
@@ -188,5 +188,5 @@ Mode 	Description
 "a" 	Append to existing file or creates new file.
 "ab" 	Append to existing file or creates new file in binary format.
 "a+" 	Read and append. Overwrites existing file or creates a new file.
-"ab+" 	Read and append in binary format. Overwrites existing file or creates a new file.`
+"ab+" 	Read and append in binary format. Overwrites existing file or creates a new file.
 
