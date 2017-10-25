@@ -1,4 +1,4 @@
-# 30 Days of Python: Cheat Sheet
+# PYTHON GUIDE
 A quick reference guide for using the Python Programming language.
 
 
