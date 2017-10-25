@@ -1,18 +1,18 @@
 ## Strings
 
-``text = "Some string, with some stuff."
+text = "Some string, with some stuff."
 
 text2 = "Yet, another string here."
 
 text3 = "Concatenation combines strings like \"" + text + "\" and \"" + text2  + "\""
-print(text3)``
+print(text3)
 
 ## Formating
 
-``\n: New Line
+`\n: New Line`
 
-text = 'Often\nYou need a new line'
-print(text)
+`text = 'Often\nYou need a new line'`
+`print(text)`
 
 \t: Tab
 
